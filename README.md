@@ -1,5 +1,5 @@
 [**Career**]
-- **[S-Tec System](https://www.s-tec.co.kr/intro/intro_01.php) (2026.08 ~ Present)** / ERP Developer
+- **[S-Tec System](https://www.saramin.co.kr/zf_user/company-info/view/csn/eU5zbi9UcFNKZGd6dDZySFNwYlU5dz09/company_nm/(%EC%A3%BC)%EC%97%90%EC%8A%A4%ED%85%8D%EC%8B%9C%EC%8A%A4%ED%85%9C?srsltid=AY6E961TlwgkZmBiSU7dRpXB9AYw4FYA5Wq5gTVQ3OHjStKiHGsT1dvN) (2026.08 ~ Present)** / ERP Developer
 - **[Deer Corporation](https://jasoseol.com/companies/15118) (2020.09 ~ 2024.01)** / Backend Developer
 
 ---
